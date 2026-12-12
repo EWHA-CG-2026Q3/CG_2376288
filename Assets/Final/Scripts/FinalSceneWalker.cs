@@ -1,4 +1,4 @@
-﻿// SceneWalker.cs — 공용 최소 1인칭 걷기 (S13~)
+// FinalSceneWalker.cs — 공용 최소 1인칭 걷기 (S13~)
 // 씬: S13_Pavilion_Finish / 오브젝트: Player
 // WASD 이동, 마우스로 둘러보기, Shift 달리기
 // 클릭하면 마우스가 화면에 고정되고, Esc로 풀림
@@ -6,7 +6,7 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 [RequireComponent(typeof(CharacterController))]
-public class SceneWalker : MonoBehaviour
+public class FinalSceneWalker : MonoBehaviour
 {
     public Transform cameraTransform;      // 자식으로 둔 카메라 (눈높이)
     public float moveSpeed = 2.5f;         // 걷는 속도 (초당 m)
