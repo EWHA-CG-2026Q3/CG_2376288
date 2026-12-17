@@ -2,8 +2,6 @@
 
 노을이 지는 바다가 천천히 밤바다로 바뀌고, 바다 위의 연꽃등이 하나둘 불을 밝히는 장면.
 
-이화여자대학교 컴퓨터그래픽스(2026년 2학기) 기말 프로젝트 · 최상아 (2376288)
-
 ## 컨셉
 
 잔잔한 바다 위에 나룻배와 연꽃등이 떠 있는 장면을, 노을에서 밤으로 시간이 흐르는 모습으로 만들었음. 중간 발표에서 장면이 너무 어둡다는 피드백을 받았는데, 불을 더 켜서 밝게 만들면 처음 의도한 고요한 밤의 분위기가 사라졌음. 그래서 처음에는 노을빛으로 장면 전체를 밝게 보여 주고, 해가 지면서 연꽃등만 은은하게 빛나는 고요한 밤바다로 돌아가게 함.
@@ -77,9 +75,3 @@ Assets/
 - `Assets/ThirdParty/Pavilion`: Table_Wood.png, Table_Wood_n.png (널빤지의 Base, Normal 맵), 수업 제공
 - `Assets/ThirdParty/Textures/water1.jpg`, `water2.jpg` (물 텍스처), 수업 제공
 - `Assets/ThirdParty/Textures/BigRock_01_T_AO.png` (바위 텍스처), [Unity URP 3D Sample](https://unity.com/demos/urp-3d-sample)의 Oasis 장면
-
-외부 에셋은 각 원작자의 라이선스를 따름.
-
-## AI 사용
-
-셰이더와 스크립트의 코드 일부 작성 및 점검, 카메라 경로 제어점 배치, 오류 원인 찾기와 기법 설명에 Claude(Anthropic)의 도움을 받음. 자세한 내용은 기말 보고서의 5. 출처에 적음.
